@@ -1,0 +1,3 @@
+# For this simple version, maybe none extra, since using only builtin json etc
+# But if future enhancements, might need:
+# nltk==<version>
